@@ -1,0 +1,26 @@
+.container {
+    background: #000;
+    min-height: 100vw;
+    width: 100%;
+    overflow: hidden;
+}
+
+.container__content {
+    max-width: 1440px;
+
+}
+
+body {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    overflow-y: hidden;
+}
+
+.purple {
+    margin-left: 80%;
+    width: 40vw;
+    height: 40vw;
+    background: radial-gradient(ellipse, purple, rgba(0, 0, 0, 0));
+    border-radius: 100%;
+}
